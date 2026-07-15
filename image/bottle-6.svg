@@ -1,0 +1,51 @@
+<svg viewBox="0 0 200 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bodyGrad-bottle-6" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bbab86"/>
+      <stop offset="45%" stop-color="#e3d3ae"/>
+      <stop offset="60%" stop-color="#fffbd6"/>
+      <stop offset="100%" stop-color="#e3d3ae"/>
+    </linearGradient>
+    <linearGradient id="capGrad-bottle-6" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8a6a3a"/>
+      <stop offset="50%" stop-color="#c9a66b"/>
+      <stop offset="100%" stop-color="#8a6a3a"/>
+    </linearGradient>
+    <linearGradient id="bgGrad-bottle-6" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3d3ae" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="200" height="320" fill="url(#bgGrad-bottle-6)"/>
+
+  <!-- soft shadow -->
+  <ellipse cx="100" cy="288" rx="46" ry="10" fill="#000000" opacity="0.12"/>
+
+  <!-- neck cap -->
+  <rect x="82" y="30" width="8" height="14" rx="2" fill="#2a2320"/>
+  <rect x="112" y="30" width="8" height="14" rx="2" fill="#2a2320"/>
+  <rect x="76" y="40" width="48" height="26" rx="4" fill="url(#capGrad-bottle-6)" stroke="#5a4326" stroke-width="1"/>
+
+  <!-- bottle body -->
+  <path d="M70 66
+           C70 66 68 78 68 90
+           L68 250
+           Q68 268 86 268
+           L114 268
+           Q132 268 132 250
+           L132 90
+           C132 78 130 66 130 66
+           Z"
+        fill="url(#bodyGrad-bottle-6)" stroke="#bbab86" stroke-width="1.5"/>
+
+  <!-- glass highlight -->
+  <path d="M78 80 C78 80 76 140 76 200 L76 240" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- label -->
+  <rect x="74" y="150" width="52" height="46" rx="2" fill="#f4ece1" opacity="0.92"/>
+  <line x1="80" y1="162" x2="120" y2="162" stroke="#c9a66b" stroke-width="1"/>
+  <text x="100" y="176" text-anchor="middle" font-family="Georgia, serif" font-size="7" fill="#3a0d1a" letter-spacing="0.5">VELOURS</text>
+  <text x="100" y="187" text-anchor="middle" font-family="Georgia, serif" font-size="5.5" fill="#5c1a2e" font-style="italic">Soleil Doré</text>
+  <line x1="80" y1="192" x2="120" y2="192" stroke="#c9a66b" stroke-width="1"/>
+</svg>

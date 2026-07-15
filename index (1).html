@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velours Parfum</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">VELOURS <span>Parfum</span></div>
+  <button class="cart-btn" onclick="openCart()">
+    Keranjang <span class="cart-count" id="cartCount">0</span>
+  </button>
+</nav>
+
+<section class="hero">
+  <div class="drape d1"></div>
+  <div class="drape d2"></div>
+  <div class="hero-content">
+    <div class="eyebrow">Parfum Artisan &middot; Bandung</div>
+    <h1>Aroma yang <em>tak lekang</em> oleh waktu</h1>
+    <p>Setiap botol Velours diracik dalam jumlah terbatas, memadukan bahan alami pilihan dengan sentuhan velvet yang hangat dan membekas lama di kulit.</p>
+    <button class="btn-gold" onclick="document.getElementById('koleksi').scrollIntoView({behavior:'smooth'})">Lihat Koleksi</button>
+  </div>
+</section>
+
+<section class="section" id="koleksi">
+  <div class="section-head">
+    <div class="eyebrow">Koleksi Kami</div>
+    <h2>Signature Collection</h2>
+  </div>
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<section class="section about">
+  <div class="eyebrow">Filosofi Kami</div>
+  <h2>Dibalut Kelembutan Velvet</h2>
+  <p>Velours berarti "beludru" dalam bahasa Perancis — sebuah bahan yang lembut namun berkarakter, sama seperti aroma yang kami ciptakan. Kami percaya parfum bukan sekadar wewangian, melainkan lapisan identitas yang menyelimuti Anda sepanjang hari.</p>
+</section>
+
+<footer>&copy; 2026 Velours Parfum. Dibuat dengan cinta di setiap tetesnya.</footer>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3>Keranjang Anda</h3>
+    <button class="close-btn" onclick="closeCart()">&times;</button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-footer">
+    <div class="total-row">
+      <span>Total</span>
+      <span id="totalPrice">Rp 0</span>
+    </div>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/js.js"></script>
+
+</body>
+</html>
